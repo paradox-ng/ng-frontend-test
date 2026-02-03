@@ -1,0 +1,53 @@
+{
+  "COMMON" : {
+    "LANGUAGES": {
+      "ENGLISH": "Inglés",
+      "SPANISH": "Español",
+      "CATALAN": "Catalan"
+    },
+    "BUTTONS": {
+      "OPEN_DETAILS": "Abrir Detalles",
+      "CLOSE": "Cerrar"
+    },
+    "PET": {
+      "NAME": "Nombre",
+      "DESCRIPTION": "Descripción",
+      "WEIGHT": "Peso",
+      "HEIGHT": "Altura",
+      "LENGTH": "Longitud",
+      "KIND": "Tipo",
+      "NUMBER_OF_LIVES": "Número de Vidas"
+    }
+  },
+  "HOME": {
+    "TITLE": "Mascotas"
+  },
+  "HEALTH_INDICATOR": {
+    "VERY_HEALTHY": "Muy Saludable",
+    "HEALTHY": "Saludable",
+    "UNHEALTHY": "No Saludable"
+  },
+  "SORTING": {
+    "SORT_BY": "Ordenar Por",
+    "NONE": "Ninguno",
+    "ASC": "Ascendente",
+    "DESC": "Descendente",
+    "ALPH_ASC": "Alfabéticamente Ascendente",
+    "ALPH_DESC": "Alfabéticamente Descendente",
+    "CAT_FIRST": "Gatos Primero",
+    "DOG_FIRST": "Perros Primero"
+  },
+  "PAGINATION": {
+    "NEXT": "Siguiente",
+    "PREVIOUS": "Anterior",
+    "PAGE": "Página",
+    "OF": "de"
+  },
+  "SEARCH_BOX": {
+    "SEARCH": "Buscar",
+    "PLACEHOLDER": "Buscar mascotas por nombre..."
+  },
+  "PET_OF_THE_DAY": {
+    "BUTTON": "Mascota Del Día"
+  }
+}

@@ -1,0 +1,63 @@
+<div class="sorting-buttons">
+  <button mat-stroked-button [matMenuTriggerFor]="sortMenu">{{ 'SORTING.SORT_BY' | translate }}</button>
+  <mat-menu #sortMenu="matMenu" xPosition="before">
+    <button mat-menu-item [matMenuTriggerFor]="sortByWeight">
+      {{ 'COMMON.PET.WEIGHT' | translate }}
+    </button>
+    <button mat-menu-item [matMenuTriggerFor]="sortByHeight">
+      {{ 'COMMON.PET.HEIGHT' | translate }}
+    </button>
+    <button mat-menu-item [matMenuTriggerFor]="sortByLength">
+      {{ 'COMMON.PET.LENGTH' | translate }}
+    </button>
+    <button mat-menu-item [matMenuTriggerFor]="sortByName">
+      {{ 'COMMON.PET.NAME' | translate }}
+    </button>
+    <button mat-menu-item [matMenuTriggerFor]="sortByKind">
+      {{ 'COMMON.PET.KIND' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(NONE_SORTING)">
+      {{ 'SORTING.NONE' | translate }}
+    </button>
+  </mat-menu>
+  <mat-menu #sortByWeight="matMenu">
+    <button mat-menu-item (click)="sortPetsEmitter(WEIGHT_ASC_SORTING)">
+      {{ 'SORTING.ASC' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(WEIGHT_DESC_SORTING)">
+      {{ 'SORTING.DESC' | translate }}
+    </button>
+  </mat-menu>
+  <mat-menu #sortByHeight="matMenu">
+    <button mat-menu-item (click)="sortPetsEmitter(HEIGHT_ASC_SORTING)">
+      {{ 'SORTING.ASC' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(HEIGHT_DESC_SORTING)">
+      {{ 'SORTING.DESC' | translate }}
+    </button>
+  </mat-menu>
+  <mat-menu #sortByLength="matMenu">
+    <button mat-menu-item (click)="sortPetsEmitter(LENGTH_ASC_SORTING)">
+      {{ 'SORTING.ASC' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(LENGTH_DESC_SORTING)">
+      {{ 'SORTING.DESC' | translate }}
+    </button>
+  </mat-menu>
+  <mat-menu #sortByName="matMenu">
+    <button mat-menu-item (click)="sortPetsEmitter(NAME_ASC_SORTING)">
+      {{ 'SORTING.ALPH_ASC' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(NAME_DESC_SORTING)">
+      {{ 'SORTING.ALPH_DESC' | translate }}
+    </button>
+  </mat-menu>
+  <mat-menu #sortByKind="matMenu">
+    <button mat-menu-item (click)="sortPetsEmitter(KIND_CAT_SORTING)">
+      {{ 'SORTING.CAT_FIRST' | translate }}
+    </button>
+    <button mat-menu-item (click)="sortPetsEmitter(KIND_DOG_SORTING)">
+      {{ 'SORTING.DOG_FIRST' | translate }}
+    </button>
+  </mat-menu>
+</div>

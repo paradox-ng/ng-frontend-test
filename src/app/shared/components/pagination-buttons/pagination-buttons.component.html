@@ -1,0 +1,17 @@
+<div class="pagination-buttons">
+  <button
+    mat-flat-button
+    (click)="pageChangedEmitter(PREVIOUS_PAGE_VALUE)"
+    [disabled]="currentPage === 1"
+  >
+    <mat-icon>navigate_before</mat-icon> {{ 'PAGINATION.PREVIOUS' | translate }}
+  </button>
+  {{ 'PAGINATION.PAGE' | translate }} {{ currentPage }} {{ 'PAGINATION.OF' | translate }} {{ totalPages$ | async }}
+  <button
+    mat-flat-button
+    (click)="pageChangedEmitter(NEXT_PAGE_VALUE)"
+    [disabled]="(totalPages$ | async) === currentPage"
+  >
+    {{ 'PAGINATION.NEXT' | translate }} <mat-icon>navigate_next</mat-icon>
+  </button>
+</div>

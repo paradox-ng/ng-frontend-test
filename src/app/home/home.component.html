@@ -1,0 +1,35 @@
+<div class="pets-page-container">
+  <h1 class="mat-h1">{{ 'HOME.TITLE' | translate }}</h1>
+  <mat-grid-list cols="3" rowHeight="75px">
+    <mat-grid-tile [colspan]="gridColsHeader$ | async" [rowspan]="1">
+      <app-search-box
+        class="search-box-container"
+        [(searchQuery)]="searchQuery"
+        (searchPets)="searchPets()"
+      >
+      </app-search-box>
+    </mat-grid-tile>
+    <mat-grid-tile [colspan]="gridColsHeader$ | async" [rowspan]="1">
+      <app-pet-of-the-day></app-pet-of-the-day>
+    </mat-grid-tile>
+    <mat-grid-tile [colspan]="gridColsHeader$ | async" [rowspan]="1">
+      <app-sorting-buttons
+        class="sorting-buttons-container"
+        (sortPets)="sortPets($event)"
+      ></app-sorting-buttons>
+    </mat-grid-tile>
+  </mat-grid-list>
+  <div class="grid-container">
+    <mat-grid-list cols="4" rowHeight="510px">
+      <div *ngFor="let pet of filteredPets$ | async">
+        <mat-grid-tile [colspan]="gridCols$ | async" [rowspan]="1">
+          <app-pet-card [pet]="pet"></app-pet-card>
+        </mat-grid-tile>
+      </div>
+    </mat-grid-list>
+  </div>
+  <app-pagination-buttons
+    [currentPage]="(currentPage$ | async) || 1"
+    (pageChange)="pageChanged($event)"
+  ></app-pagination-buttons>
+</div>

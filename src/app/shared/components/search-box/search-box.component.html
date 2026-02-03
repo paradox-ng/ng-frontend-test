@@ -1,0 +1,12 @@
+<div class="search-box">
+    <mat-form-field>
+      <mat-label>{{ 'SEARCH_BOX.SEARCH' | translate }}</mat-label>
+      <input
+        matInput
+        type="text"
+        placeholder="{{ 'SEARCH_BOX.PLACEHOLDER' | translate }}"
+        [(ngModel)]="searchQuery"
+        (input)="searchPetsEmitter()"
+      />
+    </mat-form-field>
+  </div>

@@ -1,0 +1,34 @@
+<mat-dialog-content class="dialog-container">
+  <div class="dialog-pet-image">
+      <img src="{{ dialogData.pet.photo_url }}" alt="{{ dialogData.pet.name }}" />
+  </div>
+  <app-health-indicator [pet]="dialogData.pet"></app-health-indicator>
+  <mat-list role="list" class="dialog-info">
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.NAME' | translate }}:</b> {{dialogData.pet.name}}
+    </mat-list-item>
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.KIND' | translate }}:</b> {{dialogData.pet.kind | capitalize }}
+    </mat-list-item>
+    <mat-list-item *ngIf="dialogData.pet.kind === KIND_CAT" class="dialog-info-item">
+      <b>{{ 'COMMON.PET.NUMBER_OF_LIVES' | translate }}:</b> {{dialogData.pet.number_of_lives}}
+    </mat-list-item>
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.DESCRIPTION' | translate }}:</b> {{dialogData.pet.description}}
+    </mat-list-item>
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.WEIGHT' | translate }}:</b> {{dialogData.pet.weight | parseWeight}}
+    </mat-list-item>
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.HEIGHT' | translate }}:</b> {{dialogData.pet.height | parseCentimeters}}
+    </mat-list-item>
+    <mat-list-item class="dialog-info-item">
+      <b>{{ 'COMMON.PET.LENGTH' | translate }}:</b> {{dialogData.pet.length | parseCentimeters}}
+    </mat-list-item>
+  </mat-list>
+</mat-dialog-content>
+<mat-dialog-actions class="dialog-close-button-container">
+  <button mat-raised-button mat-button mat-dialog-close cdkFocusInitial>
+    {{ 'COMMON.BUTTONS.CLOSE' | translate }}
+  </button>
+</mat-dialog-actions>

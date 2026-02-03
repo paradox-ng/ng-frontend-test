@@ -1,0 +1,22 @@
+.health-indicator-container{
+  position: absolute;
+  right: 25px;
+  margin-top: -8px;
+  z-index: 1;
+  .health-indicator-icon {
+    width: 33px;
+    height: 35px;
+    font-size: xx-large;
+  }
+  .health-indicator-icon-very-healthy {
+    color: cyan;
+  }
+  .health-indicator-icon-healthy {
+    color: green;
+    
+  }
+  .health-indicator-icon-unhealthy {
+    color: red;
+    
+  }
+}

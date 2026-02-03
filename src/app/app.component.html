@@ -1,0 +1,10 @@
+<app-loading-spinner></app-loading-spinner>
+<div class="app-container">
+  <mat-toolbar color="primary" class="header-container">
+    <span>Angular Frontend Pets</span>
+    <app-language-selector></app-language-selector>
+  </mat-toolbar>
+  <div @fadeInAnim>
+    <router-outlet />
+  </div>
+</div>

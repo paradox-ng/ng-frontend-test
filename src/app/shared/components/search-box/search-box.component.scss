@@ -1,0 +1,15 @@
+.search-box {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    mat-form-field {
+        margin-top: 15px;
+        width: 100%;
+        min-width: 200px;
+        max-width: 350px;
+        font-size: small;
+        input {
+            width: 100%;
+        }
+    }
+}

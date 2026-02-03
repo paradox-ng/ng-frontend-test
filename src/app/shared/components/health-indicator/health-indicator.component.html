@@ -1,0 +1,9 @@
+<div *ngIf="health === HEALTH_INDICATOR_VERY_HEALTHY" matTooltip="{{ 'HEALTH_INDICATOR.VERY_HEALTHY' | translate }}" matTooltipPosition="left" class="health-indicator-container">
+    <mat-icon fontIcon="medical_services" class="health-indicator-icon health-indicator-icon-very-healthy"></mat-icon>
+</div>
+<div *ngIf="health === HEALTH_INDICATOR_HEALTHY" matTooltip="{{ 'HEALTH_INDICATOR.HEALTHY' | translate }}" matTooltipPosition="left" class="health-indicator-container">
+    <mat-icon fontIcon="medical_services" class="health-indicator-icon health-indicator-icon-healthy"></mat-icon>
+</div>
+<div *ngIf="health === HEALTH_INDICATOR_UNHEALTHY" matTooltip="{{ 'HEALTH_INDICATOR.UNHEALTHY' | translate }}" matTooltipPosition="left" class="health-indicator-container">
+    <mat-icon fontIcon="medical_services" class="health-indicator-icon health-indicator-icon-unhealthy"></mat-icon>
+</div>

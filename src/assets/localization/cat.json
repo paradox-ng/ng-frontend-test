@@ -1,0 +1,53 @@
+{
+  "COMMON" : {
+    "LANGUAGES": {
+      "ENGLISH": "Anglès",
+      "SPANISH": "Espanyol",
+      "CATALAN": "Català"
+    },
+    "BUTTONS": {
+      "OPEN_DETAILS": "Obrir Detalls",
+      "CLOSE": "Tancar"
+    },
+    "PET": {
+      "NAME": "Nom",
+      "DESCRIPTION": "Descripció",
+      "WEIGHT": "Pes",
+      "HEIGHT": "Alçada",
+      "LENGTH": "Longitud",
+      "KIND": "Tipus",
+      "NUMBER_OF_LIVES": "Nombre de Vides"
+    }
+  },
+  "HOME": {
+    "TITLE": "Mascotes"
+  },
+  "HEALTH_INDICATOR": {
+    "VERY_HEALTHY": "Molt Saludable",
+    "HEALTHY": "Saludable",
+    "UNHEALTHY": "No Saludable"
+  },
+  "SORTING": {
+    "SORT_BY": "Ordenar Per",
+    "NONE": "Ningun",
+    "ASC": "Ascendent",
+    "DESC": "Descendent",
+    "ALPH_ASC": "Alfabèticament Ascendent",
+    "ALPH_DESC": "Alfabèticament Descendent",
+    "CAT_FIRST": "Gats Primers",
+    "DOG_FIRST": "Gossos Primers"
+  },
+  "PAGINATION": {
+    "NEXT": "Següent",
+    "PREVIOUS": "Anterior",
+    "PAGE": "Pàgina",
+    "OF": "de"
+  },
+  "SEARCH_BOX": {
+    "SEARCH": "Cercar",
+    "PLACEHOLDER": "Cercar mascotes per nom..."
+  },
+  "PET_OF_THE_DAY": {
+    "BUTTON": "Mascota Del Dia"
+  }
+}

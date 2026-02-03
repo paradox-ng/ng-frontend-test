@@ -1,0 +1,55 @@
+{
+  "COMMON" : {
+    "LANGUAGES": {
+      "ENGLISH": "English",
+      "SPANISH": "Spanish",
+      "CATALAN": "Catalan"
+    },
+    "BUTTONS": {
+      "OPEN_DETAILS": "Open Details",
+      "CLOSE": "Close"
+    },
+    "PET": {
+      "NAME": "Name",
+      "DESCRIPTION": "Description",
+      "WEIGHT": "Weight",
+      "HEIGHT": "Height",
+      "LENGTH": "Length",
+      "KIND": "Kind",
+      "NUMBER_OF_LIVES": "Number of Lives"
+    }
+  },
+  "HOME": {
+    "TITLE": "Pets"
+
+  },
+  "HEALTH_INDICATOR": {
+    "VERY_HEALTHY": "Very Healthy",
+    "HEALTHY": "Healthy",
+    "UNHEALTHY": "Unhealthy"
+  },
+  "SORTING": {
+    "SORT_BY": "Sort By",
+    "NONE": "None",
+    "ASC": "Ascending",
+    "DESC": "Descending",
+    "ALPH_ASC": "Alphabetically Ascending",
+    "ALPH_DESC": "Alphabetically Descending",
+    "CAT_FIRST": "Cats First",
+    "DOG_FIRST": "Dogs First"
+
+  },
+  "PAGINATION": {
+    "NEXT": "Next",
+    "PREVIOUS": "Previous",
+    "PAGE": "Page",
+    "OF": "of"
+  },
+  "SEARCH_BOX": {
+    "SEARCH": "Search",
+    "PLACEHOLDER": "Search pets by name..."
+  },
+  "PET_OF_THE_DAY": {
+    "BUTTON": "Pet Of The Day"
+  }
+}
